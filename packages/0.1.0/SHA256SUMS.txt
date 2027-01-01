@@ -1,0 +1,2 @@
+8f3d25f8edf1ffb6d35ed2c60be34e1cacbf5c0d8634e94479d6d64a4f7197a5  Hongwan-0.1.0-share-manual.zip
+25fa935f692aef5727a081aa0304ad6944ecd6132c10a83e2ada74c0bf975bff  Hongwan-0.1.0-share.mrpack

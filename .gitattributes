@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mrpack binary
+*.zip binary
+*.jar binary
+*.jpg binary
+*.png binary
+docs/*.html linguist-generated=true

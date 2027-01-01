@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="hongwan"
+version="0.1.0"
+displayName="红丸往事"
+displayTest="IGNORE_ALL_VERSION"
+authors="307 宿舍"
+description='''五段感情史。目标距离零格。
+请从单人游戏列表载入《红丸往事 | 307 宿舍》。'''
+[[dependencies.hongwan]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.hongwan]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.29,48)"
+ordering="NONE"
+side="BOTH"

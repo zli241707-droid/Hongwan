@@ -16,3 +16,9 @@ __pycache__/
 *.ncm
 /*.jpg
 /*.jpeg
+*.pyc
+*.jar
+*.mrpack
+*.zip
+!packages/*/*-share.mrpack
+!packages/*/*-share-manual.zip
