@@ -1,0 +1,18 @@
+build/
+dist/
+.local/
+__pycache__/
+*.class
+.DS_Store
+
+# Author notes and machine-local inputs remain outside the repository.
+/红丸往事-开发提示词.md
+/.env
+/.env.*
+*.ogg
+*.flac
+*.mp3
+*.wav
+*.ncm
+/*.jpg
+/*.jpeg
